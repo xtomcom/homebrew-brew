@@ -1,13 +1,13 @@
 class Rdap < Formula
   desc "A command-line RDAP client for querying domain, IP, and ASN information"
   homepage "https://github.com/xtomcom/rdap"
-  version "1.1.1"
+  version "1.1.4"
   if Hardware::CPU.arm?
     url "https://github.com/xtomcom/rdap/releases/download/v#{version}/rdap-#{version}-macos-aarch64"
-    sha256 "4e4bc636c680b3c01e0f60d2c8e5004037edd523beae3fa7fd550c0ac4da7e5f"
+    sha256 "00f6e970989b7dff61849cc6be7683a1b1773d2dd69639f3609aac50fd2904a8"
   else
     url "https://github.com/xtomcom/rdap/releases/download/v#{version}/rdap-#{version}-macos-x86_64"
-    sha256 "b7169fcad7b1e8a7b65ad4f1b944ca724bdb65eafb52340b9e274517ab0dc1f1"
+    sha256 "96d22a594a576cd80e8778aa1ca20df9eb203babc556dbbdb6b470c08cfe0d26"
   end
   license "MIT"
 
